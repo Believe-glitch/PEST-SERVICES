@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Pest Control Services</title>
+    <meta name="description" content="Contactez Pest Control Services pour un devis, une intervention rapide ou une consultation." />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <meta name="theme-color" content="#1f6fe0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-white text-slate-800">
+    <div class="bg-dark text-white text-sm py-2 hidden md:block">
+      <div class="max-w-7xl mx-auto px-4 flex flex-wrap justify-center md:justify-between gap-3">
+        <span>✓ Intervention rapide</span><span>✓ Devis gratuit</span><span>✓ Service pour particuliers et professionnels</span>
+      </div>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a href="index.html" class="brand-link flex items-center gap-3 rounded-full px-1 py-1 text-dark">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-sm font-black text-white">PC</span>
+          <span class="brand-name">Pest Control Services</span>
+        </a>
+        <button class="md:hidden p-2 rounded-lg border border-slate-200" data-mobile-toggle>
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+        <nav class="hidden md:flex items-center space-x-6 text-sm font-medium" data-mobile-menu>
+          <a href="index.html" class="nav-link text-dark">Accueil</a>
+          <a href="services.html" class="nav-link text-dark">Services</a>
+          <a href="about.html" class="nav-link text-dark">À propos</a>
+          <a href="gallery.html" class="nav-link text-dark">Galerie</a>
+          <a href="contact.html" class="nav-link active text-dark">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="bg-slate-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-[0.9fr_1.1fr] gap-10">
+          <div class="fade-in">
+            <p class="text-primary font-semibold uppercase tracking-[0.2em]">Contact</p>
+            <h1 class="mt-3 text-4xl md:text-5xl font-bold text-dark">Demandez un devis ou une intervention</h1>
+            <p class="mt-6 text-lg text-slate-600">Nous sommes disponibles pour répondre à vos questions et organiser une visite rapide.</p>
+            <div class="mt-8 space-y-4">
+              <div class="rounded-2xl border border-slate-200 bg-white p-4"><strong>Téléphone :</strong> <a href="tel:+243820000000" class="text-primary">+243 820 000 000</a></div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-4"><strong>Email :</strong> <a href="mailto:contact@pestcontrolservices-rdc.com" class="text-primary">contact@pestcontrolservices-rdc.com</a></div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-4"><strong>Adresse :</strong> Kinshasa, République Démocratique du Congo</div>
+              <div class="rounded-2xl border border-slate-200 bg-white p-4"><strong>Horaires :</strong> Lun–Ven 08h00 – 18h00</div>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="tel:+243820000000" class="footer-button bg-accent text-white">Appeler maintenant</a>
+              <a href="https://wa.me/243820000000" target="_blank" class="footer-button bg-secondary text-white">WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="fade-in rounded-[2rem] bg-white p-8 shadow-xl border border-slate-100">
+            <form data-contact-form class="space-y-4">
+              <div class="grid md:grid-cols-2 gap-4">
+                <input class="w-full rounded-2xl border border-slate-200 px-4 py-3" type="text" placeholder="Nom complet" required />
+                <input class="w-full rounded-2xl border border-slate-200 px-4 py-3" type="email" placeholder="Email" required />
+              </div>
+              <div class="grid md:grid-cols-2 gap-4">
+                <input class="w-full rounded-2xl border border-slate-200 px-4 py-3" type="tel" placeholder="Téléphone" />
+                <input class="w-full rounded-2xl border border-slate-200 px-4 py-3" type="text" placeholder="Lieu / Entreprise" />
+              </div>
+              <textarea class="w-full rounded-2xl border border-slate-200 px-4 py-3" rows="5" placeholder="Décrivez votre besoin" required></textarea>
+              <button type="submit" class="rounded-full bg-primary px-6 py-3 font-semibold text-white">Envoyer le message</button>
+              <p data-form-status class="hidden rounded-2xl bg-green-50 px-4 py-3 text-sm text-green-700"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="max-w-7xl mx-auto px-4 pb-20">
+        <div class="fade-in rounded-[2rem] overflow-hidden shadow-xl">
+          <iframe src="https://www.google.com/maps?q=Kinshasa%20RDC&z=12&output=embed" class="h-96 w-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-dark text-white">
+      <div class="max-w-7xl mx-auto px-4 py-14 grid lg:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-semibold">Pest Control Services</h3>
+          <p class="mt-4 text-slate-300">Votre partenaire de confiance pour des solutions rapides et durables contre les nuisibles.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold">Contact</h4>
+          <ul class="mt-4 space-y-2 text-slate-300">
+            <li>+243 820 000 000</li>
+            <li>contact@pestcontrolservices-rdc.com</li>
+            <li>Kinshasa, RDC</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold">Horaires</h4>
+          <ul class="mt-4 space-y-2 text-slate-300">
+            <li>Lun–Ven : 08h00 – 18h00</li>
+            <li>Samedi : 09h00 – 14h00</li>
+            <li>Dimanche : Sur rendez-vous</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold">Accès rapide</h4>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a href="tel:+243820000000" class="footer-button bg-accent text-white">Appeler</a>
+            <a href="https://wa.me/243820000000" target="_blank" class="footer-button border border-white/30 text-white">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 py-4 text-center text-sm text-slate-400">© <span data-year></span> Pest Control Services. Tous droits réservés.</div>
+    </footer>
+
+    <div class="fab-actions">
+      <a href="tel:+243820000000" class="fab-phone" aria-label="Appeler"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M3.654 1.328a.75.75 0 0 1 .92-.53l2.167.57a.75.75 0 0 1 .57.68L7.05 4.8a.75.75 0 0 1-.2.66L5.82 6.39a11.9 11.9 0 0 0 3.79 3.79l1.01-1.03a.75.75 0 0 1 .66-.2l2.62.43a.75.75 0 0 1 .68.57l.57 2.17a.75.75 0 0 1-.53.92l-1.11.29a13.4 13.4 0 0 1-10.62-10.62z"/></svg></a>
+      <a href="https://wa.me/243820000000" target="_blank" class="fab-whatsapp" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.068 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79 1.015h.004c4.368 0 7.926-3.558 7.926-7.926 0-2.117-.823-4.101-2.325-5.601Zm-5.607 12.16h-.004a6.56 6.56 0 0 1-3.34-.913l-.239-.142-2.494.653.665-2.431-.156-.249a6.56 6.56 0 0 1-1.006-3.504c0-3.628 2.95-6.578 6.578-6.578a6.56 6.56 0 0 1 6.577 6.578c0 3.629-2.95 6.578-6.578 6.578Zm3.614-4.928c-.198-.099-1.172-.578-1.354-.644-.182-.066-.314-.099-.446.099-.132.198-.513.644-.628.776-.116.132-.232.149-.43.05-.198-.099-.836-.308-1.593-.983-.589-.525-.987-1.174-1.103-1.372-.116-.198-.012-.305.087-.404.089-.089.198-.232.297-.348.099-.116.132-.199.198-.331.066-.132.033-.249-.017-.348-.05-.099-.446-1.074-.611-1.47-.165-.397-.333-.343-.446-.349-.116-.005-.249-.005-.382-.005a.73.73 0 0 0-.53.249c-.182.198-.694.678-.694 1.653s.712 1.917.81 2.049c.099.132 1.4 2.138 3.39 2.999.473.204.843.327 1.13.419.474.151.905.13 1.247.079.381-.057 1.172-.479 1.338-.942.166-.463.166-.86.116-.942-.049-.082-.182-.132-.38-.231Z"/></svg></a>
+    </div>
+    <button data-back-to-top class="back-to-top fixed z-40 rounded-full bg-dark p-4 text-white shadow-lg">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

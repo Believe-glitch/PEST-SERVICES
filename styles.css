@@ -87,7 +87,7 @@ body, html {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   background: linear-gradient(90deg, var(--primary), var(--secondary));
-  -webkit-background-clip: text;
+ -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
 }

@@ -85,28 +85,33 @@ body, html {
 }
  
 .brand-link {
-  transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
   padding: 0.55rem 0.85rem;
-  background: rgba(31, 111, 224, 0.06);
   border-radius: 999px;
-  box-shadow: 0 10px 25px rgba(31, 111, 224, 0.06);
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  box-shadow: 0 8px 20px rgba(16, 33, 58, 0.04);
 }
  
 .brand-link:hover {
-  opacity: 0.95;
   transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(31, 111, 224, 0.1);
+  opacity: 0.96;
 }
  
 .brand-name {
-  font-size: 1.15rem;
+  font-size: 1.08rem;
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   background: linear-gradient(90deg, var(--primary), var(--secondary));
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
+  line-height: 1.1;
 }
  
 .nav-cta,
@@ -236,12 +241,23 @@ body, html {
   justify-content: center;
   padding: 0.85rem 1.2rem;
   border-radius: 999px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
  
 .hero-cta:hover {
   transform: translateY(-2px);
   box-shadow: 0 14px 28px rgba(16, 33, 58, 0.16);
+}
+ 
+.hero-cta--filled {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border: 1px solid transparent;
+  box-shadow: 0 14px 30px rgba(31, 111, 224, 0.22);
+}
+ 
+.hero-cta--filled:hover {
+  box-shadow: 0 18px 34px rgba(31, 111, 224, 0.28);
 }
  
 .nav-cta,
@@ -352,14 +368,27 @@ body, html {
 .back-to-top {
   opacity: 0;
   pointer-events: none;
-  transform: translateY(1rem);
-  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: translateY(1rem) scale(0.96);
+  transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 24px rgba(16, 33, 58, 0.16);
 }
  
 .back-to-top.show {
   opacity: 1;
   pointer-events: auto;
-  transform: translateY(0);
+  transform: translateY(0) scale(1);
+}
+ 
+.back-to-top.is-compact {
+  opacity: 0.86;
+  transform: translateY(0.35rem) scale(0.96);
+}
+ 
+.back-to-top.is-compact.show {
+  opacity: 0.94;
+  transform: translateY(0) scale(1);
 }
  
 .quick-actions {
@@ -435,6 +464,42 @@ body, html {
   height: 11rem;
   object-fit: cover;
   border-radius: 1rem;
+}
+
+.service-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px rgba(16, 33, 58, 0.1);
+  border-color: rgba(31, 111, 224, 0.24);
+}
+
+.service-link {
+  margin-top: auto;
+}
+
+.hero-panel {
+  background: linear-gradient(135deg, rgba(31, 111, 224, 0.06), rgba(46, 191, 107, 0.05));
+}
+
+.service-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(31, 111, 224, 0.18);
+  box-shadow: 0 18px 36px rgba(16, 33, 58, 0.12);
+}
+
+.service-link {
+  align-self: flex-start;
+}
+
+.hero-panel {
+  background: linear-gradient(135deg, rgba(31, 111, 224, 0.06), rgba(46, 191, 107, 0.05));
 }
 
 .infestation-card {

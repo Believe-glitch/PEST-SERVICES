@@ -62,19 +62,23 @@ document.addEventListener('DOMContentLoaded', () => {
   };
  
   const handleScroll = () => {
-    if (window.scrollY > window.innerHeight / 2) {
-      backToTop?.classList.add('show');
-    } else {
-      backToTop?.classList.remove('show');
-    }
+    const isMobile = window.matchMedia('(max-width: 768px)').matches;
+    const scrollTop = window.scrollY;
+    const viewHeight = window.innerHeight;
+    const pageHeight = document.documentElement.scrollHeight - viewHeight;
+    const nearBottom = pageHeight > 0 && scrollTop > pageHeight - 220;
+    const shouldShow = scrollTop > 500 || nearBottom;
+ 
+    backToTop?.classList.toggle('show', shouldShow);
+    backToTop?.classList.toggle('is-compact', isMobile && shouldShow && !nearBottom);
   };
  
   window.addEventListener('scroll', handleScroll);
+  window.addEventListener('resize', handleScroll);
   handleScroll();
  
   backToTop?.addEventListener('click', () => {
-    const isHome = window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || window.location.pathname === '';
-    window.scrollTo({ top: isHome ? 120 : 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
  
   // Formulaire de contact : envoi réel des données via FormSubmit (AJAX),

@@ -62,7 +62,8 @@ document.addEventListener('DOMContentLoaded', () => {
   };
  
   const handleScroll = () => {
-    if (window.scrollY > window.innerHeight / 2) {
+    const threshold = Math.max(window.innerHeight * 1.5, 1200);
+    if (window.scrollY > threshold) {
       backToTop?.classList.add('show');
     } else {
       backToTop?.classList.remove('show');
@@ -73,8 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
   handleScroll();
  
   backToTop?.addEventListener('click', () => {
-    const isHome = window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || window.location.pathname === '';
-    window.scrollTo({ top: isHome ? 120 : 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
  
   // Formulaire de contact : envoi réel des données via FormSubmit (AJAX),

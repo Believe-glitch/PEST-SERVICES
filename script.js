@@ -62,23 +62,19 @@ document.addEventListener('DOMContentLoaded', () => {
   };
  
   const handleScroll = () => {
-    const isMobile = window.matchMedia('(max-width: 768px)').matches;
-    const scrollTop = window.scrollY;
-    const viewHeight = window.innerHeight;
-    const pageHeight = document.documentElement.scrollHeight - viewHeight;
-    const nearBottom = pageHeight > 0 && scrollTop > pageHeight - 220;
-    const shouldShow = scrollTop > 500 || nearBottom;
- 
-    backToTop?.classList.toggle('show', shouldShow);
-    backToTop?.classList.toggle('is-compact', isMobile && shouldShow && !nearBottom);
+    if (window.scrollY > window.innerHeight / 2) {
+      backToTop?.classList.add('show');
+    } else {
+      backToTop?.classList.remove('show');
+    }
   };
  
   window.addEventListener('scroll', handleScroll);
-  window.addEventListener('resize', handleScroll);
   handleScroll();
  
   backToTop?.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const isHome = window.location.pathname.endsWith('index.html') || window.location.pathname === '/' || window.location.pathname === '';
+    window.scrollTo({ top: isHome ? 120 : 0, behavior: 'smooth' });
   });
  
   // Formulaire de contact : envoi réel des données via FormSubmit (AJAX),
@@ -136,12 +132,18 @@ document.addEventListener('DOMContentLoaded', () => {
         lightboxImage.src = img.src;
         lightboxImage.alt = img.alt;
         lightbox.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
       }
     });
   });
  
-  lightbox?.addEventListener('click', () => {
-    lightbox.classList.add('hidden');
+  const fermerLightbox = () => {
+    lightbox?.classList.add('hidden');
+    document.body.classList.remove('overflow-hidden');
+  };
+ 
+  lightbox?.addEventListener('click', fermerLightbox);
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') fermerLightbox();
   });
 });
- 
